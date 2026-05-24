@@ -1,0 +1,6 @@
+{
+  "name": "Konnectly",
+  "description": "Professional-grade trading platform featuring real-time price pinning, social copy trading, and an ad-supported reward system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

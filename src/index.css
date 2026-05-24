@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Redefine zinc palette for Sophisticated Dark theme */
+  --color-zinc-50: #030712;
+  --color-zinc-100: #10151E;
+  --color-zinc-150: #161C27;
+  --color-zinc-200: #1E293B;
+  --color-zinc-250: #29354A;
+  --color-zinc-300: #94A3B8;
+  --color-zinc-400: #64748B;
+  --color-zinc-450: #64748B;
+  --color-zinc-500: #64748B;
+  --color-zinc-600: #475569;
+  --color-zinc-650: #94A3B8;
+  --color-zinc-700: #334155;
+  --color-zinc-705: #94A3B8;
+  --color-zinc-750: #CBD5E1;
+  --color-zinc-800: #1E293B;
+  --color-zinc-805: #1E293B;
+  --color-zinc-850: #161C27;
+  --color-zinc-855: #1E293B;
+  --color-zinc-900: #0D1117;
+  --color-zinc-950: #07090E;
+  --color-zinc-955: #0D1117;
+
+  /* Redefine slate palette for Sophisticated Dark theme */
+  --color-slate-50: #07090E;
+  --color-slate-100: #0D1117;
+  --color-slate-200: #10151E;
+  --color-slate-300: #94A3B8;
+  --color-slate-400: #64748B;
+  --color-slate-500: #475569;
+  --color-slate-600: #334155;
+  --color-slate-700: #1E293B;
+  --color-slate-800: #1E293B;
+  --color-slate-900: #0D1117;
+  --color-slate-950: #07090E;
+}
+
+/* Custom fade animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
